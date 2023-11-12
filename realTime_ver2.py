@@ -14,13 +14,13 @@ n_Bolli = 20
 n_Anorm = 50
 
 # どの通貨が欲しい？
-# fxPair_names = ["USDJPY", "EURJPY", "GBPJPY", "AUDJPY",
-#                 "CADJPY", "CHFJPY", "NZDJPY", "EURUSD",
-#                 "GBPUSD", "EURGBP", "AUDUSD", "EURCHF",
-#                 "AUDNZD", "EURCAD", "AUDCHF", "CADCHF",
-#                 "USDCHF", "GBPCHF", "NZDCHF",
-#                 "MXNJPY", "HKDJPY", "ZARJPY"] # サーチ対象の通貨ペア
-fxPair_names = ["USDJPY", "EURJPY"]
+fxPair_names = ["USDJPY", "EURJPY", "GBPJPY", "AUDJPY",
+                "CADJPY", "CHFJPY", "NZDJPY", "EURUSD",
+                "GBPUSD", "EURGBP", "AUDUSD", "EURCHF",
+                "AUDNZD", "EURCAD", "AUDCHF", "CADCHF",
+                "USDCHF", "GBPCHF", "NZDCHF",
+                "MXNJPY", "HKDJPY", "ZARJPY"] # サーチ対象の通貨ペア
+# fxPair_names = ["USDJPY", "EURJPY"]
 
 # どの足が欲しい？
 def_intervals = ["5m", "15m", "30m", "60m", "90m", "1d"] # サーチ対象の足
