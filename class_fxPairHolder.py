@@ -23,11 +23,11 @@ class fxPair_Holder:
 
         ### 送信先関連
         # シグナルを通知するBOTのtoken
-        self.token = "MTE2ODc4ODc0OTQ1NTQ2NjU2OA.GEADaS.WbHoWeb1Jy_WwtMUxQ8ePwQ-1gurRp-gW8dcyU"
+        self.token = ""
         # シグナルを送り付けるDiscordのwebhook
-        self.webhook = "https://discord.com/api/webhooks/1167577734051024946/rnX1yOh3hVctBLxw8JGDEpUNC0ZtEqEl1Ht7UBFzvHjigieSlTfxrnPZtO9v5koYQxv1"
+        self.webhook = ""
         # シグナルを送り付けるDiscordのchannelのid
-        self.channel_id = "1167874939412545699"
+        self.channel_id = ""
     
     # ボリンジャーバンドの移動平均足数に変更があるなら
     def set_n_Bolli(self, n_Bolli:int):
