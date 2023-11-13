@@ -2,6 +2,7 @@
 # https://www.oracle.com/jp/virtualization/technologies/vm/downloads/virtualbox-downloads.html
 
 from class_fxPairHolder import fxPair_Holder
+import os
 
 
 ########## リアルタイムシグナル通知プログラムのmain文です。
@@ -41,7 +42,7 @@ init_periods = def_init_periods + add_init_periods
 ref_periods = def_ref_periods + add_ref_periods
 
 # シグナルを通知するBOTのtoken
-token = "MTE2ODc4ODc0OTQ1NTQ2NjU2OA.GEADaS.WbHoWeb1Jy_WwtMUxQ8ePwQ-1gurRp-gW8dcyU"
+token = os.getenv("TOKEN")
 chanID_debug = 1173345334982877246
 
 # 通貨ごとのDiscordのchannel_id
