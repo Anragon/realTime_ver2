@@ -242,6 +242,9 @@ def make_fxEnbeds_ver2(fxPair:str, interval:str, state:str, position:str):
                     "image": {
                         "url"       : "attachment://sample.jpg"
                     },
+                    "footer": {
+                        "text": "From Render"
+                    },
                     "fields": [
                         {
                             "name": ":mag: Scope",
